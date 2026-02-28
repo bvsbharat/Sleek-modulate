@@ -1,0 +1,25 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>sleekVoice Releases</title>
+        <item>
+            <title>1.62</title>
+            <pubDate>Sat, 29 Nov 2025 11:50:19 +0545</pubDate>
+            <sparkle:version>162</sparkle:version>
+            <sparkle:shortVersionString>1.62</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+
+                <h3>What's New in Version 1.62</h3>
+                <ul>
+                    <li>Fix license verification issue</li>
+                    <li>Improved text formatting</li>
+                    <li>Improved clipboard handling</li>
+                    <li>Support for adding custom start/stop sounds</li>
+                </ul>
+
+            ]]></description>
+            <enclosure url="https://github.com/Beingpax/sleekVoice/releases/download/v1.62/sleekVoice.dmg" length="24628631" type="application/octet-stream" sparkle:edSignature="OKOasDHQJz70Mdpb1VASyfgwz+UreiIAvuCAzWSSOX62swC1NM6jtqBNYr5NpVxV8o5JBgBxfydFRthCbqy1AA=="/>
+        </item>
+    </channel>
+</rss>
